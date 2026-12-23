@@ -22,8 +22,10 @@
   <div class="main-news__list">
     {% if categories %}
       <div data-main-slider class="articles__slider swiper">
+        {% if categories|length > 1 %}
         <button data-btn-prev class="slider__btn-prev"></button>
         <button data-btn-next class="slider__btn-next"></button>
+        {% endif %}
         <div class="swiper-wrapper">
           {% for cat in categories %}
             <div class="swiper-slide">
